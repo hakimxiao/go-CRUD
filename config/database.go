@@ -11,7 +11,7 @@ import (
 var DB *sql.DB // TIPE *sql.DB
 
 func ConnectDB()  {
-	db, err := sql.Open("mysql", "root:root@/go_products")
+	db, err := sql.Open("mysql", "root:@/go_products?parseTime=true")
 	if err != nil {
 		panic(err)
 	}
