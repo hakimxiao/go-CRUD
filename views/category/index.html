@@ -11,7 +11,7 @@
 
 <body>
     <!-- NAVBAR -->
-    <nav class="navbar sm:navbar-expand bg-1 fg-2 bg-dark">
+    <nav class="navbar sm:navbar-expand bg-1 fg-2">
         <div class="container">
             <a class="navbar-brand text-light" href="/">Go Products</a>
             <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav"
@@ -39,7 +39,7 @@
 
         <h2>List Categories</h2>
         <hr>
-        <a href="/categories/add" class="btn btn-primary">Add Category</a>
+        <a href="/categories/add" class="btn-solid theme-primary">Add Category</a>
         <table class="table table-bordered mt-2 text-center">
             <thead>
                 <tr>
@@ -52,8 +52,8 @@
                 <tr>
                     <td>{{ .Name }}</td>
                     <td>
-                        <a href="/categories/edit?id={{ .Id }}" class="btn btn-edit text-light">Edit</a>
-                        <a href="/categories/delete?id={{ .Id }}" class="btn btn-danger text-light"
+                        <a href="/categories/edit?id={{ .Id }}" class="btn-solid theme-inverse text-light">Edit</a>
+                        <a href="/categories/delete?id={{ .Id }}" class="btn-solid theme-danger text-light"
                             onclick="return confirm('Are you sure want to delete this category ?')">Delete</a>
                     </td>
                 </tr>
